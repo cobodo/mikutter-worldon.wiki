@@ -1,2 +1,2 @@
 # 更新履歴
-* 2018-03-07 commit 1ac1cdd16e7c5c54284adca1dbc4601f9ff727f2 にてアカウント情報に互換性が無くなったため、これより前に登録されたアカウントがある状態でプラグインを更新した場合は、mikutterへのアカウント登録をもう一度行なう必要がある。datasource等への影響はなし。
+* 2018-03-07 commit 1ac1cdd16e7c5c54284adca1dbc4601f9ff727f2 にてアカウント情報に互換性が無くなったため、これより前に登録されたアカウントがある状態でプラグインを更新した場合は、mikutterへのアカウント登録をもう一度行なう必要がある。datasource等への影響はなし。 cf. [#15](https://github.com/cobodo/mikutter-worldon/issues/15)
